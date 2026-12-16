@@ -5,13 +5,15 @@ breakdown, every requirement marked matched / partial / missing with the CV line
 an experience check, and suggestions that **never invent experience**.
 Everything runs on a **local LLM** through Ollama, so an analysis costs nothing.
 
-![JobFit analysis pipeline](assets/architecture.png)
+![JobFit fit report](assets/screenshot-report.png)
 
 ## Screenshots
 
-| Upload | Live progress | Fit report |
-|---|---|---|
-| ![Upload](assets/screenshot-upload.png) | ![Progress](assets/screenshot-progress.png) | ![Report](assets/screenshot-report.png) |
+| Upload | Live progress |
+|---|---|
+| ![Upload](assets/screenshot-upload.png) | ![Progress](assets/screenshot-progress.png) |
+
+The CV and job in these screenshots are invented samples.
 
 ## Features
 
@@ -26,6 +28,8 @@ Everything runs on a **local LLM** through Ollama, so an analysis costs nothing.
 - **Evaluation set** of 10 CV/job pairs with a script that prints precision and recall
 
 ## How it works
+
+![JobFit analysis pipeline](assets/architecture.png)
 
 ```mermaid
 flowchart TD
