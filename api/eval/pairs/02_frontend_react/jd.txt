@@ -1,0 +1,9 @@
+Senior Frontend Engineer (React) at Driftwood Travel (fictional)
+What you will do: own the booking flow, work closely with design.
+What we need:
+* 4+ years building web front ends
+* React with TypeScript
+* State management (Redux or similar)
+* Testing with Jest and an end-to-end tool such as Cypress or Playwright
+* Accessibility (WCAG) knowledge
+Bonus: Next.js, GraphQL, design tooling like Figma

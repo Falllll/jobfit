@@ -1,0 +1,14 @@
+Backend Engineer at Lumen Freight (a fictional company)
+
+We move parcels across the region and need a backend engineer for our routing platform.
+
+Requirements:
+- 4+ years of professional backend experience
+- Strong Python and FastAPI
+- PostgreSQL and Redis in production
+- Docker and Kubernetes
+
+Nice to have:
+- Kafka is a plus
+- AWS
+- GraphQL

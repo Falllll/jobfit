@@ -1,0 +1,11 @@
+Dee Example
+Machine Learning Engineer
+Experience
+ML Engineer, Thistle Search (fictional), 08/2021 - Present
+- Trained ranking models in PyTorch and served them behind FastAPI.
+- Built a RAG prototype with embeddings stored in pgvector.
+- Tracked experiments with MLflow.
+Data Scientist, Copperleaf Retail (fictional), 2018 - 2021
+- Built demand forecasts with scikit-learn and XGBoost.
+Skills
+Python, PyTorch, scikit-learn, Hugging Face, NumPy, pandas, SQL, Docker

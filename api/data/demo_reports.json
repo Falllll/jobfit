@@ -1,0 +1,926 @@
+{
+ "note": "Demo reports of fictional CVs and job descriptions, computed once with the local model.",
+ "generatedWith": "granite4.1:8b-q4_K_M",
+ "reports": [
+  {
+   "id": "80eaa6f1-480b-5239-beea-82b58095bf5d",
+   "status": "done",
+   "error": null,
+   "jobTitle": "Python Backend Engineer - Quayside Ledger",
+   "cvFilename": "ari-testwell-cv.pdf",
+   "modelName": "granite4.1:8b-q4_K_M",
+   "createdAt": "2026-12-15T18:31:00.645381+00:00",
+   "finishedAt": "2026-12-15T18:31:00.645381+00:00",
+   "result": {
+    "score": 83,
+    "breakdown": {
+     "components": {
+      "must": {
+       "weight": 50,
+       "available": true,
+       "value": 1.0,
+       "effectiveWeight": 50.0,
+       "points": 50.0,
+       "note": null,
+       "matched": 5,
+       "partial": 0,
+       "missing": 0,
+       "total": 5
+      },
+      "nice": {
+       "weight": 15,
+       "available": true,
+       "value": 0.1667,
+       "effectiveWeight": 15.0,
+       "points": 2.5,
+       "note": null,
+       "matched": 0,
+       "partial": 1,
+       "missing": 2,
+       "total": 3
+      },
+      "years": {
+       "weight": 20,
+       "available": true,
+       "value": 1.0,
+       "effectiveWeight": 20.0,
+       "points": 20.0,
+       "note": null,
+       "requiredYears": 3,
+       "foundYears": 7.6
+      },
+      "semantic": {
+       "weight": 15,
+       "available": true,
+       "value": 0.6955,
+       "effectiveWeight": 15.0,
+       "points": 10.43,
+       "note": null,
+       "rawCosine": 0.6782
+      }
+     },
+     "availableWeight": 100
+    },
+    "requirements": [
+     {
+      "text": "3+ years of professional Python",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "Python"
+      ],
+      "matchedSkills": [
+       "Python"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L5",
+        "text": "- Built REST APIs in Python with FastAPI and SQLAlchemy on Postgres.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Git, Linux",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "FastAPI or Django",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "FastAPI",
+       "Django"
+      ],
+      "matchedSkills": [
+       "FastAPI",
+       "Django"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L5",
+        "text": "- Built REST APIs in Python with FastAPI and SQLAlchemy on Postgres.",
+        "similarity": null
+       },
+       {
+        "lineId": "L9",
+        "text": "- Maintained Django apps and Docker images; deployed with GitHub Actions.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Git, Linux",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "PostgreSQL, including schema design and migrations",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "PostgreSQL"
+      ],
+      "matchedSkills": [
+       "PostgreSQL"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L5",
+        "text": "- Built REST APIs in Python with FastAPI and SQLAlchemy on Postgres.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Git, Linux",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Docker",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "Docker"
+      ],
+      "matchedSkills": [
+       "Docker"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L9",
+        "text": "- Maintained Django apps and Docker images; deployed with GitHub Actions.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Git, Linux",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Writing automated tests with pytest",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "pytest"
+      ],
+      "matchedSkills": [
+       "pytest"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L7",
+        "text": "- Wrote pytest suites and kept coverage above 85%.",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Kafka",
+      "kind": "nice",
+      "status": "missing",
+      "skills": [
+       "Kafka"
+      ],
+      "matchedSkills": [],
+      "matchMethod": null,
+      "similarity": 0.4158,
+      "evidence": []
+     },
+     {
+      "text": "AWS",
+      "kind": "nice",
+      "status": "missing",
+      "skills": [
+       "AWS"
+      ],
+      "matchedSkills": [],
+      "matchMethod": null,
+      "similarity": 0.492,
+      "evidence": []
+     },
+     {
+      "text": "Experience with payments or accounting software",
+      "kind": "nice",
+      "status": "partial",
+      "skills": [],
+      "matchedSkills": [],
+      "matchMethod": "semantic",
+      "similarity": 0.5796,
+      "evidence": [
+       {
+        "lineId": "L4",
+        "text": "Backend Engineer, Bluefin Payments (fictional), Jan 2022 - Present",
+        "similarity": 0.5796
+       }
+      ]
+     }
+    ],
+    "experience": {
+     "requiredYears": 3,
+     "foundYears": 7.6,
+     "foundMonths": 91,
+     "meetsRequirement": true,
+     "entries": [
+      {
+       "lineId": "L4",
+       "text": "Backend Engineer, Bluefin Payments (fictional), Jan 2022 - Present",
+       "start": "2022-01",
+       "end": "2026-12",
+       "present": true,
+       "months": 60,
+       "years": 5.0
+      },
+      {
+       "lineId": "L8",
+       "text": "Software Developer, Pinecrest Media (fictional), 06/2019 - 12/2021",
+       "start": "2019-06",
+       "end": "2021-12",
+       "present": false,
+       "months": 31,
+       "years": 2.6
+      }
+     ]
+    },
+    "summary": "Fit score 83/100. The candidate demonstrates a strong fit for the role with matched skills in Python (3+ years), FastAPI/Django, PostgreSQL, Docker, and pytest testing, all evidenced by specific CV lines. The most important gap is the absence of Kafka and AWS experience, though the candidate has partial exposure to payments/accounting software through their current role. The years check confirms the candidate has over the required 3 years of experience.",
+    "suggestions": [
+     {
+      "type": "highlight",
+      "text": "Emphasize the candidate's extensive experience with Python, FastAPI, Django, PostgreSQL, Docker, and pytest testing, as these are core requirements of the role.",
+      "lineIds": [
+       "L5",
+       "L9",
+       "L11",
+       "L7"
+      ]
+     },
+     {
+      "type": "missing",
+      "text": "Consider gaining experience with Kafka, as it is a nice-to-have skill for this position.",
+      "lineIds": []
+     },
+     {
+      "type": "missing",
+      "text": "Develop AWS skills to enhance the candidate's profile for cloud-based deployments.",
+      "lineIds": []
+     },
+     {
+      "type": "missing",
+      "text": "Further experience with payments or accounting software could strengthen the candidate's suitability for roles involving financial systems.",
+      "lineIds": []
+     }
+    ],
+    "guardrailDrops": 0,
+    "timingsMs": {
+     "parsing": 0,
+     "extracting": 5110,
+     "matching": 634,
+     "writing": 7780,
+     "total": 13524
+    },
+    "warnings": [],
+    "extraction": {
+     "method": "llm",
+     "llmAttempts": 1,
+     "fallbackReason": null,
+     "yearsSource": "llm",
+     "embeddings": "ok",
+     "embeddedLines": 9,
+     "writerAttempts": 1,
+     "writerFallbackReason": null,
+     "writer": "llm",
+     "guardrailReasons": [],
+     "summarySource": "llm",
+     "suggestionsSource": "llm"
+    }
+   }
+  },
+  {
+   "id": "05114f36-a02d-560f-bd43-8606dea33607",
+   "status": "done",
+   "error": null,
+   "jobTitle": "Senior Frontend Engineer (React)",
+   "cvFilename": "bea-fixture-cv.pdf",
+   "modelName": "granite4.1:8b-q4_K_M",
+   "createdAt": "2026-12-15T18:31:16.290725+00:00",
+   "finishedAt": "2026-12-15T18:31:16.290725+00:00",
+   "result": {
+    "score": 77,
+    "breakdown": {
+     "components": {
+      "must": {
+       "weight": 50,
+       "available": true,
+       "value": 0.8,
+       "effectiveWeight": 50.0,
+       "points": 40.0,
+       "note": null,
+       "matched": 4,
+       "partial": 0,
+       "missing": 1,
+       "total": 5
+      },
+      "nice": {
+       "weight": 15,
+       "available": true,
+       "value": 0.6667,
+       "effectiveWeight": 15.0,
+       "points": 10.0,
+       "note": null,
+       "matched": 2,
+       "partial": 0,
+       "missing": 1,
+       "total": 3
+      },
+      "years": {
+       "weight": 20,
+       "available": true,
+       "value": 1.0,
+       "effectiveWeight": 20.0,
+       "points": 20.0,
+       "note": null,
+       "requiredYears": 4,
+       "foundYears": 7.8
+      },
+      "semantic": {
+       "weight": 15,
+       "available": true,
+       "value": 0.4924,
+       "effectiveWeight": 15.0,
+       "points": 7.39,
+       "note": null,
+       "rawCosine": 0.597
+      }
+     },
+     "availableWeight": 100
+    },
+    "requirements": [
+     {
+      "text": "4+ years building web front ends",
+      "kind": "must",
+      "status": "matched",
+      "skills": [],
+      "matchedSkills": [],
+      "matchMethod": "semantic",
+      "similarity": 0.6377,
+      "evidence": [
+       {
+        "lineId": "L2",
+        "text": "Frontend Developer",
+        "similarity": 0.6377
+       },
+       {
+        "lineId": "L11",
+        "text": "JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma",
+        "similarity": 0.5407
+       },
+       {
+        "lineId": "L9",
+        "text": "- Built pages with HTML, CSS and jQuery.",
+        "similarity": 0.5371
+       }
+      ]
+     },
+     {
+      "text": "React with TypeScript",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "React",
+       "TypeScript"
+      ],
+      "matchedSkills": [
+       "React",
+       "TypeScript"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L5",
+        "text": "- Built a patient portal in React and TypeScript with Next.js.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "State management (Redux or similar)",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "Redux"
+      ],
+      "matchedSkills": [
+       "Redux"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L11",
+        "text": "JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Testing with Jest and an end-to-end tool such as Cypress or Playwright",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "Jest",
+       "Cypress",
+       "Playwright"
+      ],
+      "matchedSkills": [
+       "Jest",
+       "Playwright"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L6",
+        "text": "- Styled components with Tailwind CSS; tested with Jest and Playwright.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Accessibility (WCAG) knowledge",
+      "kind": "must",
+      "status": "missing",
+      "skills": [],
+      "matchedSkills": [],
+      "matchMethod": null,
+      "similarity": 0.3422,
+      "evidence": []
+     },
+     {
+      "text": "Next.js",
+      "kind": "nice",
+      "status": "matched",
+      "skills": [
+       "Next.js"
+      ],
+      "matchedSkills": [
+       "Next.js"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L5",
+        "text": "- Built a patient portal in React and TypeScript with Next.js.",
+        "similarity": null
+       },
+       {
+        "lineId": "L11",
+        "text": "JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "GraphQL",
+      "kind": "nice",
+      "status": "missing",
+      "skills": [
+       "GraphQL"
+      ],
+      "matchedSkills": [],
+      "matchMethod": null,
+      "similarity": 0.4481,
+      "evidence": []
+     },
+     {
+      "text": "design tooling like Figma",
+      "kind": "nice",
+      "status": "matched",
+      "skills": [
+       "Figma"
+      ],
+      "matchedSkills": [
+       "Figma"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L11",
+        "text": "JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma",
+        "similarity": null
+       }
+      ]
+     }
+    ],
+    "experience": {
+     "requiredYears": 4,
+     "foundYears": 7.8,
+     "foundMonths": 94,
+     "meetsRequirement": true,
+     "entries": [
+      {
+       "lineId": "L4",
+       "text": "Frontend Developer, Lantern Health (fictional), March 2021 - Present",
+       "start": "2021-03",
+       "end": "2026-12",
+       "present": true,
+       "months": 70,
+       "years": 5.8
+      },
+      {
+       "lineId": "L8",
+       "text": "Junior Web Developer, Orchard Prints (fictional), 2019 - 2021",
+       "start": "2019-01",
+       "end": "2020-12",
+       "present": false,
+       "months": 24,
+       "years": 2.0
+      }
+     ]
+    },
+    "summary": "Fit score 77/100. The candidate demonstrates a strong fit for the role with matched skills in key areas such as React with TypeScript, state management using Redux, testing with Jest and Playwright, and proficiency in Next.js and design tooling like Figma. The most important gap is the lack of accessibility (WCAG) knowledge. The candidate's 7.8 years of experience comfortably exceeds the required 4 years, confirming their relevant experience level.",
+    "suggestions": [
+     {
+      "type": "highlight",
+      "text": "Emphasize the candidate's expertise in React with TypeScript and state management using Redux, as these are critical for the role.",
+      "lineIds": [
+       "L5",
+       "L11"
+      ]
+     },
+     {
+      "type": "highlight",
+      "text": "Promote the candidate's proficiency in testing with Jest and Playwright, which aligns well with the required testing skills.",
+      "lineIds": [
+       "L6",
+       "L11"
+      ]
+     },
+     {
+      "type": "highlight",
+      "text": "Leverage the candidate's experience with Next.js and design tooling like Figma, as these are valuable assets for modern web development.",
+      "lineIds": [
+       "L5",
+       "L11"
+      ]
+     },
+     {
+      "type": "missing",
+      "text": "Address the missing accessibility (WCAG) knowledge, as this is a must-have requirement for the role.",
+      "lineIds": []
+     },
+     {
+      "type": "missing",
+      "text": "Consider learning GraphQL, as it is a nice-to-have skill that could further enhance the candidate's qualifications.",
+      "lineIds": []
+     },
+     {
+      "type": "missing",
+      "text": "Ensure the candidate gains practical experience with accessibility standards to meet the WCAG requirement.",
+      "lineIds": []
+     }
+    ],
+    "guardrailDrops": 0,
+    "timingsMs": {
+     "parsing": 0,
+     "extracting": 5044,
+     "matching": 409,
+     "writing": 10192,
+     "total": 15645
+    },
+    "warnings": [],
+    "extraction": {
+     "method": "llm",
+     "llmAttempts": 1,
+     "fallbackReason": null,
+     "yearsSource": "llm",
+     "embeddings": "ok",
+     "embeddedLines": 8,
+     "writerAttempts": 1,
+     "writerFallbackReason": null,
+     "writer": "llm",
+     "guardrailReasons": [],
+     "summarySource": "llm",
+     "suggestionsSource": "llm"
+    }
+   }
+  },
+  {
+   "id": "0365b965-e69a-587e-98b8-979d9107c34e",
+   "status": "done",
+   "error": null,
+   "jobTitle": "Mobile Engineer (React Native)",
+   "cvFilename": "fen-mockwell-cv.pdf",
+   "modelName": "granite4.1:8b-q4_K_M",
+   "createdAt": "2026-12-15T18:31:27.096445+00:00",
+   "finishedAt": "2026-12-15T18:31:27.096445+00:00",
+   "result": {
+    "score": 69,
+    "breakdown": {
+     "components": {
+      "must": {
+       "weight": 50,
+       "available": true,
+       "value": 0.625,
+       "effectiveWeight": 50.0,
+       "points": 31.25,
+       "note": null,
+       "matched": 1,
+       "partial": 3,
+       "missing": 0,
+       "total": 4
+      },
+      "nice": {
+       "weight": 15,
+       "available": true,
+       "value": 0.6667,
+       "effectiveWeight": 15.0,
+       "points": 10.0,
+       "note": null,
+       "matched": 2,
+       "partial": 0,
+       "missing": 1,
+       "total": 3
+      },
+      "years": {
+       "weight": 20,
+       "available": true,
+       "value": 1.0,
+       "effectiveWeight": 20.0,
+       "points": 20.0,
+       "note": null,
+       "requiredYears": 3,
+       "foundYears": 9.0
+      },
+      "semantic": {
+       "weight": 15,
+       "available": true,
+       "value": 0.5092,
+       "effectiveWeight": 15.0,
+       "points": 7.64,
+       "note": null,
+       "rawCosine": 0.6037
+      }
+     },
+     "availableWeight": 100
+    },
+    "requirements": [
+     {
+      "text": "3+ years building mobile apps",
+      "kind": "must",
+      "status": "partial",
+      "skills": [],
+      "matchedSkills": [],
+      "matchMethod": "semantic",
+      "similarity": 0.5806,
+      "evidence": [
+       {
+        "lineId": "L5",
+        "text": "- Built the iOS and Android app in Flutter and Dart.",
+        "similarity": 0.5806
+       },
+       {
+        "lineId": "L2",
+        "text": "Mobile Developer",
+        "similarity": 0.5688
+       }
+      ]
+     },
+     {
+      "text": "React Native with TypeScript",
+      "kind": "must",
+      "status": "partial",
+      "skills": [
+       "React Native",
+       "TypeScript"
+      ],
+      "matchedSkills": [],
+      "matchMethod": "semantic",
+      "similarity": 0.5392,
+      "evidence": [
+       {
+        "lineId": "L10",
+        "text": "Flutter, Dart, Kotlin, Firebase, REST, Git, Figma",
+        "similarity": 0.5392
+       },
+       {
+        "lineId": "L5",
+        "text": "- Built the iOS and Android app in Flutter and Dart.",
+        "similarity": 0.5098
+       },
+       {
+        "lineId": "L2",
+        "text": "Mobile Developer",
+        "similarity": 0.5022
+       }
+      ]
+     },
+     {
+      "text": "Publishing to the App Store and Google Play",
+      "kind": "must",
+      "status": "partial",
+      "skills": [],
+      "matchedSkills": [],
+      "matchMethod": "semantic",
+      "similarity": 0.5942,
+      "evidence": [
+       {
+        "lineId": "L8",
+        "text": "- Wrote Kotlin apps; consumed REST APIs; published to Google Play.",
+        "similarity": 0.5942
+       },
+       {
+        "lineId": "L5",
+        "text": "- Built the iOS and Android app in Flutter and Dart.",
+        "similarity": 0.5137
+       }
+      ]
+     },
+     {
+      "text": "Consuming REST or GraphQL APIs",
+      "kind": "must",
+      "status": "matched",
+      "skills": [
+       "REST",
+       "GraphQL"
+      ],
+      "matchedSkills": [
+       "REST"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L8",
+        "text": "- Wrote Kotlin apps; consumed REST APIs; published to Google Play.",
+        "similarity": null
+       },
+       {
+        "lineId": "L10",
+        "text": "Flutter, Dart, Kotlin, Firebase, REST, Git, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Swift or Kotlin native modules",
+      "kind": "nice",
+      "status": "matched",
+      "skills": [
+       "Swift",
+       "Kotlin"
+      ],
+      "matchedSkills": [
+       "Kotlin"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L8",
+        "text": "- Wrote Kotlin apps; consumed REST APIs; published to Google Play.",
+        "similarity": null
+       },
+       {
+        "lineId": "L10",
+        "text": "Flutter, Dart, Kotlin, Firebase, REST, Git, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Firebase",
+      "kind": "nice",
+      "status": "matched",
+      "skills": [
+       "Firebase"
+      ],
+      "matchedSkills": [
+       "Firebase"
+      ],
+      "matchMethod": "taxonomy",
+      "similarity": null,
+      "evidence": [
+       {
+        "lineId": "L6",
+        "text": "- Integrated Firebase auth, Firestore and push notifications.",
+        "similarity": null
+       },
+       {
+        "lineId": "L10",
+        "text": "Flutter, Dart, Kotlin, Firebase, REST, Git, Figma",
+        "similarity": null
+       }
+      ]
+     },
+     {
+      "text": "Jest",
+      "kind": "nice",
+      "status": "missing",
+      "skills": [
+       "Jest"
+      ],
+      "matchedSkills": [],
+      "matchMethod": null,
+      "similarity": 0.4658,
+      "evidence": []
+     }
+    ],
+    "experience": {
+     "requiredYears": 3,
+     "foundYears": 9.0,
+     "foundMonths": 108,
+     "meetsRequirement": true,
+     "entries": [
+      {
+       "lineId": "L4",
+       "text": "Mobile Developer, Brightwater Fitness (fictional), 2021 - Present",
+       "start": "2021-01",
+       "end": "2026-12",
+       "present": true,
+       "months": 72,
+       "years": 6.0
+      },
+      {
+       "lineId": "L7",
+       "text": "Android Developer, Tollgate Parking (fictional), 2018 - 2021",
+       "start": "2018-01",
+       "end": "2020-12",
+       "present": false,
+       "months": 36,
+       "years": 3.0
+      }
+     ]
+    },
+    "summary": "Fit score 69/100. The candidate demonstrates strong alignment with the job requirements, particularly in consuming REST APIs, using Kotlin and Firebase, and has extensive mobile development experience (9 years vs. the 3-year requirement). However, the candidate lacks experience with React Native and TypeScript, and has not used Jest for testing, which are notable gaps.",
+    "suggestions": [
+     {
+      "type": "highlight",
+      "text": "Emphasize the candidate's 9 years of mobile development experience and proficiency with Kotlin and Firebase.",
+      "lineIds": [
+       "L8",
+       "L6",
+       "L10"
+      ]
+     },
+     {
+      "type": "missing",
+      "text": "Gain experience with React Native and TypeScript to fully meet the must-have mobile framework requirement.",
+      "lineIds": []
+     }
+    ],
+    "guardrailDrops": 1,
+    "timingsMs": {
+     "parsing": 0,
+     "extracting": 4367,
+     "matching": 514,
+     "writing": 5923,
+     "total": 10804
+    },
+    "warnings": [],
+    "extraction": {
+     "method": "llm",
+     "llmAttempts": 1,
+     "fallbackReason": null,
+     "yearsSource": "llm",
+     "embeddings": "ok",
+     "embeddedLines": 8,
+     "writerAttempts": 1,
+     "writerFallbackReason": null,
+     "writer": "llm",
+     "guardrailReasons": [
+      "calls a skill missing that is not a missing requirement"
+     ],
+     "summarySource": "llm",
+     "suggestionsSource": "llm"
+    }
+   }
+  }
+ ]
+}

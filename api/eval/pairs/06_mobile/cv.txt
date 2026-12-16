@@ -1,0 +1,10 @@
+Fen Mockwell
+Mobile Developer
+Experience
+Mobile Developer, Brightwater Fitness (fictional), 2021 - Present
+- Built the iOS and Android app in Flutter and Dart.
+- Integrated Firebase auth, Firestore and push notifications.
+Android Developer, Tollgate Parking (fictional), 2018 - 2021
+- Wrote Kotlin apps; consumed REST APIs; published to Google Play.
+Skills
+Flutter, Dart, Kotlin, Firebase, REST, Git, Figma

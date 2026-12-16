@@ -1,0 +1,11 @@
+Cal Placeholder
+Data Engineer
+Experience
+Data Engineer, Meadow Grocers (fictional), Feb 2020 - Present
+- Built batch pipelines in PySpark and scheduled them with Airflow.
+- Modelled the warehouse in Snowflake with dbt.
+- Wrote SQL for finance dashboards in Looker.
+Analyst, Harbourline Insurance (fictional), 2017 - 2020
+- Automated Excel reports with Python and pandas.
+Skills
+Python, SQL, Apache Spark, Apache Airflow, dbt, Snowflake, pandas, Git

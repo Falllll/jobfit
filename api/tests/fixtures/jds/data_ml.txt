@@ -1,0 +1,26 @@
+Machine Learning Engineer, Search Relevance - Orchard Index (fictional company)
+
+Orchard Index is a product search engine for independent bookshops. We are moving from keyword search
+to hybrid retrieval and need an engineer who can ship models, not only notebooks.
+
+You will
+- Build embedding-based retrieval and re-ranking for 4 million book listings
+- Run offline evaluations and A/B tests, and report results honestly
+- Put models into production behind low-latency APIs
+
+Must have
+- 4+ years of experience in machine learning or data engineering roles
+- Python with pandas and NumPy
+- PyTorch or TensorFlow
+- Practical NLP: embeddings, transformers, Hugging Face
+- SQL and building data pipelines (Airflow or similar)
+- A solid grasp of statistics and experiment design
+
+Preferred
+- Vector databases such as pgvector or Qdrant
+- Experience with LLMs and retrieval-augmented generation
+- Spark for large batch jobs
+- MLflow or another experiment tracker
+- Docker and Kubernetes
+
+We are a team of 14. Hybrid work from our Leeds office two days a week.

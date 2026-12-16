@@ -1,0 +1,14 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Java", kind: must}
+  - {text: "Spring Boot microservices", kind: must}
+  - {text: "Event-driven systems with Kafka", kind: must}
+  - {text: "Relational databases (PostgreSQL or Oracle)", kind: must}
+  - {text: "Mentoring and code reviews", kind: must}
+  - {text: "Kubernetes", kind: nice}
+  - {text: "Domain-driven design", kind: nice}
+  - {text: "Banking or payments experience", kind: nice}
+required_years: 7
+cv_skills: ["Java", "Spring Boot", "Hibernate", "Kafka", "RabbitMQ", "PostgreSQL", "Oracle Database", "JUnit", "Jenkins", "Docker", "Microservices", "Code Review", "Spring"]

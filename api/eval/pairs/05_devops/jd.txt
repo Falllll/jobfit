@@ -1,0 +1,12 @@
+Senior DevOps Engineer at Cobblestone Energy (fictional)
+About the role: keep our platform fast, safe and boring.
+Requirements
+- 5+ years in DevOps, SRE or platform roles
+- Kubernetes in production
+- Infrastructure as code with Terraform
+- AWS or Google Cloud
+- CI/CD pipelines (GitLab CI or GitHub Actions)
+- Observability: Prometheus, Grafana or Datadog
+Nice to have
+- Go or Python scripting
+- Security hardening (CIS benchmarks)

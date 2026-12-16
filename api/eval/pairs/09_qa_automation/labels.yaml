@@ -1,0 +1,12 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Playwright or Cypress", kind: must}
+  - {text: "API testing (Postman or similar)", kind: must}
+  - {text: "CI pipelines", kind: must}
+  - {text: "Clear bug reports", kind: must}
+  - {text: "Performance testing (k6 or JMeter)", kind: nice}
+  - {text: "Healthcare or regulated industry experience", kind: nice}
+required_years: 2
+cv_skills: ["Playwright", "Selenium", "TypeScript", "Python", "pytest", "Postman", "Jira", "GitLab CI"]

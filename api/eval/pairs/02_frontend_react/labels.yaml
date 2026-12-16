@@ -1,0 +1,13 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "React with TypeScript", kind: must}
+  - {text: "State management (Redux or similar)", kind: must}
+  - {text: "Testing with Jest and Cypress or Playwright", kind: must}
+  - {text: "Accessibility (WCAG)", kind: must}
+  - {text: "Next.js", kind: nice}
+  - {text: "GraphQL", kind: nice}
+  - {text: "Figma", kind: nice}
+required_years: 4
+cv_skills: ["JavaScript", "TypeScript", "React", "Next.js", "Redux", "Tailwind CSS", "Jest", "Figma", "Playwright", "HTML", "CSS", "jQuery", "Performance Optimization"]

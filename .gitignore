@@ -12,6 +12,9 @@ __pycache__/
 .env.local
 *.db
 *.sqlite
+*.db-wal
+*.db-shm
+*.db-journal
 api/uploads/
 
 # Editors and OS

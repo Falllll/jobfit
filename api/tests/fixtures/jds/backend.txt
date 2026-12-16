@@ -1,0 +1,26 @@
+Senior Backend Engineer - Harbor Ledger (fictional company)
+
+Harbor Ledger builds invoicing software for small shipping agencies. You will own the services that
+turn port-call data into invoices and keep them correct under load.
+
+What you will do
+- Design and run Python services that process around 300k invoice events a day
+- Own our PostgreSQL schema, migrations and query performance
+- Build and document REST APIs used by our web app and by partners
+- Keep the event pipeline on Kafka healthy and observable
+
+What we need
+- 5+ years of professional software engineering experience
+- Strong Python, ideally with FastAPI or Django
+- Deep PostgreSQL knowledge: indexing, query plans, migrations
+- REST API design and versioning
+- Docker and CI/CD pipelines
+- Writing clear technical documents in English
+
+Nice to have
+- Kafka or another event streaming platform
+- Experience on AWS (ECS, RDS)
+- Terraform
+- Prior work on billing or financial systems
+
+Benefits: remote-friendly, 25 days of holiday, learning budget.

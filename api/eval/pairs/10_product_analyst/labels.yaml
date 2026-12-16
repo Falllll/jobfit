@@ -1,0 +1,12 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Advanced SQL", kind: must}
+  - {text: "Experimentation and A/B testing", kind: must}
+  - {text: "Dashboards in Tableau, Looker or Power BI", kind: must}
+  - {text: "Communicating findings to non-technical stakeholders", kind: must}
+  - {text: "Python or R", kind: nice}
+  - {text: "dbt", kind: nice}
+required_years: 2
+cv_skills: ["SQL", "BigQuery", "Python", "pandas", "Tableau", "Statistics"]

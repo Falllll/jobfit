@@ -1,0 +1,11 @@
+Eli Sampleton
+Platform Engineer
+Experience
+Platform Engineer, Ironbark Logistics (fictional), May 2020 - Present
+- Ran 40 services on Kubernetes (EKS) with Helm charts.
+- Wrote Terraform for AWS networking, RDS and S3.
+- Set up Prometheus and Grafana alerting; on-call rotation lead.
+Systems Administrator, Fernhill College (fictional), 2016 - 2020
+- Managed Ubuntu servers with Ansible and Bash scripts.
+Skills
+Kubernetes, Terraform, AWS, Docker, Helm, Prometheus, Grafana, Ansible, Bash, Linux

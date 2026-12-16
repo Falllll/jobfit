@@ -1,0 +1,204 @@
+# Skill taxonomy: the only place that decides which words mean the same skill.
+#
+# name            canonical skill name (shown in reports)
+# aliases         other spellings; matched case-insensitively, on word boundaries
+# case_sensitive  terms (name or alias) that only match with this exact casing, because the
+#                 lower-case form is an ordinary English word ("Go", "React", "Express")
+# category        for grouping only
+
+# --- Languages ---
+- {name: Python, category: language}
+- {name: Java, category: language}
+- {name: JavaScript, aliases: [JS, ECMAScript, ES6], category: language}
+- {name: TypeScript, aliases: [TS], case_sensitive: [TS], category: language}
+- {name: Go, aliases: [Golang], case_sensitive: [Go], category: language}
+- {name: Rust, case_sensitive: [Rust], category: language}
+- {name: C, case_sensitive: [C], category: language}
+- {name: C++, aliases: [CPP], category: language}
+- {name: C#, aliases: [CSharp, C Sharp], category: language}
+- {name: Kotlin, category: language}
+- {name: Swift, case_sensitive: [Swift], category: language}
+- {name: Ruby, case_sensitive: [Ruby], category: language}
+- {name: PHP, category: language}
+- {name: Scala, category: language}
+- {name: R, aliases: [R language, RStudio], case_sensitive: [R], category: language}
+- {name: Dart, case_sensitive: [Dart], category: language}
+- {name: Elixir, category: language}
+- {name: Haskell, category: language}
+- {name: Lua, category: language}
+- {name: Perl, category: language}
+- {name: Bash, aliases: [Shell scripting, shell script, Zsh], category: language}
+- {name: PowerShell, category: language}
+- {name: SQL, category: language}
+- {name: HTML, aliases: [HTML5], category: language}
+- {name: CSS, aliases: [CSS3], category: language}
+- {name: Solidity, category: language}
+- {name: MATLAB, category: language}
+
+# --- Web and backend frameworks ---
+- {name: React, aliases: [React.js, ReactJS], case_sensitive: [React], category: framework}
+- {name: Next.js, aliases: [NextJS, Next JS], category: framework}
+- {name: Vue.js, aliases: [Vue, VueJS, Vue 3], category: framework}
+- {name: Nuxt, aliases: [Nuxt.js, NuxtJS], category: framework}
+- {name: Angular, aliases: [AngularJS, Angular.js], category: framework}
+- {name: Svelte, aliases: [SvelteKit], category: framework}
+- {name: Node.js, aliases: [Node, NodeJS, Node JS], case_sensitive: [Node], category: runtime}
+- {name: Deno, category: runtime}
+- {name: Bun, case_sensitive: [Bun], category: runtime}
+- {name: Express, aliases: [Express.js, ExpressJS], case_sensitive: [Express], category: framework}
+- {name: NestJS, aliases: [Nest.js], category: framework}
+- {name: Django, category: framework}
+- {name: Django REST Framework, aliases: [DRF], category: framework}
+- {name: Flask, category: framework}
+- {name: FastAPI, category: framework}
+- {name: Spring Boot, aliases: [SpringBoot], category: framework}
+- {name: Spring, aliases: [Spring Framework], case_sensitive: [Spring], category: framework}
+- {name: Hibernate, category: framework}
+- {name: .NET, aliases: [dotnet, .NET Core, ASP.NET, ASP.NET Core], category: framework}
+- {name: Laravel, category: framework}
+- {name: Symfony, category: framework}
+- {name: Ruby on Rails, aliases: [Rails, RoR], case_sensitive: [Rails], category: framework}
+- {name: Phoenix, case_sensitive: [Phoenix], category: framework}
+- {name: Gin, case_sensitive: [Gin], category: framework}
+- {name: Tailwind CSS, aliases: [Tailwind, TailwindCSS], category: framework}
+- {name: Bootstrap, case_sensitive: [Bootstrap], category: framework}
+- {name: Redux, category: framework}
+- {name: jQuery, category: framework}
+- {name: React Native, category: framework}
+- {name: Flutter, category: framework}
+- {name: Electron, case_sensitive: [Electron], category: framework}
+- {name: SQLAlchemy, category: framework}
+- {name: Pydantic, category: framework}
+- {name: Celery, category: framework}
+- {name: Prisma, category: framework}
+
+# --- APIs and protocols ---
+- {name: REST, aliases: [RESTful, REST API, REST APIs, RESTful API, RESTful APIs], case_sensitive: [REST], category: api}
+- {name: GraphQL, category: api}
+- {name: gRPC, category: api}
+- {name: WebSockets, aliases: [WebSocket, Socket.IO], category: api}
+- {name: OpenAPI, aliases: [Swagger], category: api}
+- {name: OAuth, aliases: [OAuth2, OAuth 2.0, OpenID Connect, OIDC], category: api}
+- {name: JWT, aliases: [JSON Web Token, JSON Web Tokens], category: api}
+
+# --- Databases and storage ---
+- {name: PostgreSQL, aliases: [Postgres, psql, PostGIS], category: database}
+- {name: MySQL, aliases: [MariaDB], category: database}
+- {name: SQLite, category: database}
+- {name: Microsoft SQL Server, aliases: [SQL Server, MSSQL, T-SQL], category: database}
+- {name: Oracle Database, aliases: [Oracle DB, PL/SQL], category: database}
+- {name: MongoDB, aliases: [Mongo, Mongoose], category: database}
+- {name: Redis, category: database}
+- {name: Elasticsearch, aliases: [Elastic Search, OpenSearch, ELK], category: database}
+- {name: Cassandra, category: database}
+- {name: DynamoDB, category: database}
+- {name: Firebase, aliases: [Firestore], category: database}
+- {name: Supabase, category: database}
+- {name: Neo4j, category: database}
+- {name: Snowflake, case_sensitive: [Snowflake], category: database}
+- {name: BigQuery, category: database}
+- {name: Amazon Redshift, aliases: [Redshift], category: database}
+- {name: ClickHouse, category: database}
+- {name: pgvector, category: database}
+- {name: Pinecone, category: database}
+- {name: Qdrant, category: database}
+
+# --- Messaging ---
+- {name: Kafka, aliases: [Apache Kafka], category: messaging}
+- {name: RabbitMQ, category: messaging}
+- {name: Amazon SQS, aliases: [SQS], category: messaging}
+
+# --- Cloud ---
+- {name: AWS, aliases: [Amazon Web Services], category: cloud}
+- {name: Google Cloud, aliases: [GCP, Google Cloud Platform], category: cloud}
+- {name: Azure, aliases: [Microsoft Azure], category: cloud}
+- {name: AWS Lambda, aliases: [Lambda functions], category: cloud}
+- {name: Amazon S3, aliases: [S3], category: cloud}
+- {name: Amazon EC2, aliases: [EC2], category: cloud}
+- {name: Cloudflare, category: cloud}
+- {name: Vercel, category: cloud}
+- {name: Heroku, category: cloud}
+- {name: Serverless, case_sensitive: [Serverless], category: cloud}
+
+# --- DevOps and infrastructure ---
+- {name: Docker, aliases: [Docker Compose, Dockerfile], category: devops}
+- {name: Kubernetes, aliases: [K8s, kubectl, EKS, GKE, AKS], category: devops}
+- {name: Helm, case_sensitive: [Helm], category: devops}
+- {name: Terraform, category: devops}
+- {name: Ansible, category: devops}
+- {name: CI/CD, aliases: [CI / CD, continuous integration, continuous delivery, continuous deployment], category: devops}
+- {name: GitHub Actions, category: devops}
+- {name: GitLab CI, aliases: [GitLab CI/CD], category: devops}
+- {name: Jenkins, category: devops}
+- {name: Linux, aliases: [Ubuntu, Debian, CentOS, RHEL], category: devops}
+- {name: Nginx, category: devops}
+- {name: Prometheus, category: devops}
+- {name: Grafana, category: devops}
+- {name: Datadog, category: devops}
+- {name: OpenTelemetry, aliases: [OTel], category: devops}
+- {name: Sentry, case_sensitive: [Sentry], category: devops}
+- {name: Git, aliases: [GitHub, GitLab, Bitbucket], category: tool}
+
+# --- Data and ML ---
+- {name: Machine Learning, aliases: [ML], case_sensitive: [ML], category: ml}
+- {name: Deep Learning, category: ml}
+- {name: NLP, aliases: [Natural Language Processing], category: ml}
+- {name: Computer Vision, category: ml}
+- {name: LLM, aliases: [LLMs, Large Language Models, Large Language Model], category: ml}
+- {name: RAG, aliases: [Retrieval-Augmented Generation, Retrieval Augmented Generation], case_sensitive: [RAG], category: ml}
+- {name: Prompt Engineering, category: ml}
+- {name: Embeddings, aliases: [vector embeddings, embedding models], category: ml}
+- {name: Vector Databases, aliases: [vector database, vector store, vector stores], category: ml}
+- {name: PyTorch, category: ml}
+- {name: TensorFlow, aliases: [Keras], category: ml}
+- {name: scikit-learn, aliases: [sklearn, scikit learn], category: ml}
+- {name: Hugging Face, aliases: [HuggingFace, Transformers library], category: ml}
+- {name: LangChain, category: ml}
+- {name: LlamaIndex, category: ml}
+- {name: Ollama, category: ml}
+- {name: OpenAI API, aliases: [OpenAI], category: ml}
+- {name: XGBoost, aliases: [LightGBM], category: ml}
+- {name: MLflow, category: ml}
+- {name: MLOps, category: ml}
+- {name: pandas, category: data}
+- {name: NumPy, category: data}
+- {name: Jupyter, aliases: [Jupyter Notebook, JupyterLab], category: data}
+- {name: Apache Spark, aliases: [Spark, PySpark], case_sensitive: [Spark], category: data}
+- {name: Apache Airflow, aliases: [Airflow], category: data}
+- {name: dbt, aliases: [data build tool], case_sensitive: [dbt], category: data}
+- {name: ETL, aliases: [ELT, data pipelines, data pipeline], category: data}
+- {name: Data Warehousing, aliases: [data warehouse, data warehouses], category: data}
+- {name: Statistics, aliases: [statistical analysis, A/B testing], category: data}
+- {name: Tableau, category: data}
+- {name: Power BI, aliases: [PowerBI], category: data}
+- {name: Looker, category: data}
+
+# --- Testing ---
+- {name: pytest, category: testing}
+- {name: Jest, case_sensitive: [Jest], category: testing}
+- {name: Vitest, category: testing}
+- {name: Cypress, category: testing}
+- {name: Playwright, category: testing}
+- {name: Selenium, category: testing}
+- {name: JUnit, category: testing}
+- {name: Unit Testing, aliases: [unit tests, unit test], category: testing}
+- {name: Test-Driven Development, aliases: [TDD], category: testing}
+
+# --- Practices and architecture ---
+- {name: Microservices, aliases: [microservice, micro-services], category: practice}
+- {name: System Design, category: practice}
+- {name: Distributed Systems, category: practice}
+- {name: Event-Driven Architecture, aliases: [event-driven, event driven], category: practice}
+- {name: Domain-Driven Design, aliases: [DDD], category: practice}
+- {name: Agile, aliases: [Scrum, Kanban], case_sensitive: [Agile], category: practice}
+- {name: Code Review, aliases: [code reviews], category: practice}
+- {name: Web Security, aliases: [OWASP, application security], category: practice}
+- {name: Caching, category: practice}
+- {name: Performance Optimization, aliases: [performance tuning], category: practice}
+
+# --- Tools ---
+- {name: Figma, category: tool}
+- {name: Jira, category: tool}
+- {name: Postman, category: tool}
+- {name: Webpack, category: tool}
+- {name: Vite, case_sensitive: [Vite], category: tool}

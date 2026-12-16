@@ -1,0 +1,10 @@
+Hal Notreal
+Site Reliability Engineer
+Experience
+SRE, Quillon Streaming (fictional), Apr 2022 - Present
+- Wrote Go services for traffic routing; gRPC between services.
+- Ran PostgreSQL and Redis on GKE; incident commander for P1 outages.
+Backend Developer, Marigold Games (fictional), 2019 - 2022
+- Built Node.js game servers with WebSockets.
+Skills
+Go, gRPC, Kubernetes, Google Cloud, PostgreSQL, Redis, Node.js, OpenTelemetry

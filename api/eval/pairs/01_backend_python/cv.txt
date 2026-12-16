@@ -1,0 +1,11 @@
+Ari Testwell
+Backend Engineer
+Experience
+Backend Engineer, Bluefin Payments (fictional), Jan 2022 - Present
+- Built REST APIs in Python with FastAPI and SQLAlchemy on Postgres.
+- Ran Celery workers on Redis for settlement jobs.
+- Wrote pytest suites and kept coverage above 85%.
+Software Developer, Pinecrest Media (fictional), 06/2019 - 12/2021
+- Maintained Django apps and Docker images; deployed with GitHub Actions.
+Skills
+Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Git, Linux

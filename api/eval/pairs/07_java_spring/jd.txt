@@ -1,0 +1,11 @@
+Lead Java Engineer, Payments Core - Gullwing Finance (fictional)
+Must-haves:
+1. 7+ years with Java
+2. Spring Boot microservices
+3. Event-driven systems with Kafka
+4. Relational databases (PostgreSQL or Oracle)
+5. Mentoring and code reviews
+Pluses:
+- Kubernetes
+- Domain-driven design
+- Experience in banking or payments

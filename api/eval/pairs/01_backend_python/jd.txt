@@ -1,0 +1,12 @@
+Python Backend Engineer - Quayside Ledger (fictional)
+We run accounting APIs for small businesses.
+Requirements
+- 3+ years of professional Python
+- FastAPI or Django
+- PostgreSQL, including schema design and migrations
+- Docker
+- Writing automated tests with pytest
+Nice to have
+- Kafka
+- AWS
+- Experience with payments or accounting software

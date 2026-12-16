@@ -1,0 +1,11 @@
+Bea Fixture
+Frontend Developer
+Experience
+Frontend Developer, Lantern Health (fictional), March 2021 - Present
+- Built a patient portal in React and TypeScript with Next.js.
+- Styled components with Tailwind CSS; tested with Jest and Playwright.
+- Improved Lighthouse performance from 61 to 94.
+Junior Web Developer, Orchard Prints (fictional), 2019 - 2021
+- Built pages with HTML, CSS and jQuery.
+Skills
+JavaScript, TypeScript, React, Next.js, Redux, Tailwind CSS, Jest, Figma

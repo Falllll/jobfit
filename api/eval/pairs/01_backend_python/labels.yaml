@@ -1,0 +1,14 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Python", kind: must}
+  - {text: "FastAPI or Django", kind: must}
+  - {text: "PostgreSQL schema design and migrations", kind: must}
+  - {text: "Docker", kind: must}
+  - {text: "Automated tests with pytest", kind: must}
+  - {text: "Kafka", kind: nice}
+  - {text: "AWS", kind: nice}
+  - {text: "Payments or accounting software experience", kind: nice}
+required_years: 3
+cv_skills: ["Python", "FastAPI", "Django", "PostgreSQL", "Redis", "Celery", "Docker", "Git", "Linux", "SQLAlchemy", "REST", "pytest", "GitHub Actions"]

@@ -1,0 +1,10 @@
+Jo Synthetic
+Product Analyst
+Experience
+Product Analyst, Ashgrove Learning (fictional), Sep 2021 - Present
+- Ran A/B tests on onboarding; wrote SQL in BigQuery.
+- Built Tableau dashboards for weekly product reviews.
+Marketing Analyst, Tidepool Cosmetics (fictional), 2019 - 2021
+- Analysed campaigns in Python with pandas; Excel modelling.
+Skills
+SQL, BigQuery, Python, pandas, Tableau, Statistics

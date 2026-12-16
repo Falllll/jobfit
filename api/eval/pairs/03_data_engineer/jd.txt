@@ -1,0 +1,12 @@
+Data Engineer, Analytics Platform - Kestrel Mobility (fictional)
+Responsibilities: build and run our data pipelines, partner with analysts.
+Must have
+- Strong SQL
+- Python for data processing
+- Workflow orchestration with Airflow or Dagster
+- Experience with a cloud data warehouse (Snowflake, BigQuery or Redshift)
+- 3 years in data engineering
+Preferred
+- dbt
+- Kafka or another streaming tool
+- Terraform

@@ -1,0 +1,12 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Go or Rust for production services", kind: must}
+  - {text: "Kubernetes and Google Cloud", kind: must}
+  - {text: "Incident response and postmortems", kind: must}
+  - {text: "Distributed tracing (OpenTelemetry)", kind: must}
+  - {text: "Terraform", kind: nice}
+  - {text: "Kafka", kind: nice}
+required_years: 3
+cv_skills: ["Go", "gRPC", "Kubernetes", "Google Cloud", "PostgreSQL", "Redis", "Node.js", "OpenTelemetry", "WebSockets"]

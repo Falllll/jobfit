@@ -1,13 +1,70 @@
 @import "tailwindcss";
 
+/*
+ * JobFit reads like a CV that someone marked up at a desk: paper, ink, a pencilled margin with
+ * line numbers, a highlighter for what is proven and a red pen for what is missing.
+ * One hue family (warm stone); colour only ever means a status.
+ */
 @theme inline {
   --font-sans: var(--font-geist-sans), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* surfaces: the desk, the sheet on it, the inset field you write into */
+  --color-desk: #f4f1ec;
+  --color-paper: #fbfaf8;
+  --color-sheet: #ffffff;
+  --color-field: #f6f4f0;
+
+  /* ink: four text levels */
+  --color-ink: #1c1917;
+  --color-ink-soft: #44403c;
+  --color-pencil: #66605a; /* >= 5.4:1 on every surface (WCAG AA) */
+  --color-faint: #736c66; /* quietest text that still passes AA (>= 4.5:1 on every surface) */
+
+  /* rules: borders that disappear until you look for them */
+  --color-rule: rgba(28, 25, 23, 0.1);
+  --color-rule-soft: rgba(28, 25, 23, 0.06);
+  --color-rule-strong: rgba(28, 25, 23, 0.22);
+
+  /* status marks */
+  --color-marker: #3f6212; /* highlighter on proof: matched */
+  --color-marker-wash: #ecf3dc;
+  --color-redpen: #b42318; /* missing */
+  --color-redpen-wash: #fbeae7;
+  --color-amber: #a15c07; /* warnings, partial */
+  --color-amber-wash: #fbf1df;
+  --color-margin: #e9e3d8; /* the gutter behind line numbers */
 }
 
 body {
-  background: #fbfaf8;
-  color: #1c1917;
+  background: var(--color-paper);
+  color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* Hatched fill for a part of the score that does not exist yet. */
+.hatch {
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(28, 25, 23, 0.14) 0 1px,
+    transparent 1px 6px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

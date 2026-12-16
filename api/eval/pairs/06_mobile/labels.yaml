@@ -1,0 +1,12 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "React Native with TypeScript", kind: must}
+  - {text: "Publishing to the App Store and Google Play", kind: must}
+  - {text: "Consuming REST or GraphQL APIs", kind: must}
+  - {text: "Swift or Kotlin native modules", kind: nice}
+  - {text: "Firebase", kind: nice}
+  - {text: "Jest", kind: nice}
+required_years: 3
+cv_skills: ["Flutter", "Dart", "Kotlin", "Firebase", "REST", "Git", "Figma"]

@@ -1,0 +1,10 @@
+Mobile Engineer (React Native) - Juniper Pets (fictional)
+Requirements
+- 3+ years building mobile apps
+- React Native with TypeScript
+- Publishing to the App Store and Google Play
+- Consuming REST or GraphQL APIs
+Nice to have
+- Swift or Kotlin native modules
+- Firebase
+- Jest

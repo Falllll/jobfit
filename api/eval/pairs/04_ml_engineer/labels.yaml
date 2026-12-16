@@ -1,0 +1,13 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Python and PyTorch", kind: must}
+  - {text: "Shipping NLP models (transformers, Hugging Face)", kind: must}
+  - {text: "Embeddings and vector search for retrieval and ranking", kind: must}
+  - {text: "Docker and model serving", kind: must}
+  - {text: "MLflow or Weights & Biases", kind: nice}
+  - {text: "Kubernetes", kind: nice}
+  - {text: "Statistics and A/B testing", kind: nice}
+required_years: null
+cv_skills: ["Python", "PyTorch", "scikit-learn", "Hugging Face", "NumPy", "pandas", "SQL", "Docker", "FastAPI", "RAG", "Embeddings", "pgvector", "MLflow", "XGBoost", "Machine Learning"]

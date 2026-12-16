@@ -1,0 +1,10 @@
+Product Analyst - Fernbrook Bank (fictional)
+Requirements
+- SQL (advanced)
+- Experimentation and A/B testing
+- Dashboards in Tableau, Looker or Power BI
+- 2+ years in product or marketing analytics
+- Communicating findings to non-technical stakeholders
+Nice to have
+- Python or R
+- dbt

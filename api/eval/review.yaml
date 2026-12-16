@@ -1,0 +1,3 @@
+# Set to true only after the owner has read and corrected every eval/pairs/*/labels.yaml.
+# Until then run_eval.py prints a draft-labels warning above its table.
+reviewed_by_owner: false

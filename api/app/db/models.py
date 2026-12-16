@@ -20,6 +20,7 @@ from sqlalchemy import (
     Text,
     Uuid,
 )
+from sqlalchemy import false as sa_false
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db.base import Base
@@ -53,6 +54,8 @@ class Analysis(Base):
     jd_text: Mapped[str] = mapped_column(Text)
     model_name: Mapped[str | None] = mapped_column(String(128))
     is_demo: Mapped[bool] = mapped_column(Boolean, default=False)
+    # True while the worker waits for Ollama to load the chat model (cold start), for the progress view.
+    warming: Mapped[bool] = mapped_column(Boolean, default=False, server_default=sa_false())
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
     finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
@@ -72,6 +75,10 @@ class AnalysisResult(Base):
     suggestions: Mapped[list[dict[str, Any]]] = mapped_column(JSON)
     guardrail_drops: Mapped[int] = mapped_column(Integer, default=0)
     timings_ms: Mapped[dict[str, Any]] = mapped_column(JSON)
+    # PDF extraction warnings shown on the report: [{code, message}]
+    warnings: Mapped[list[dict[str, Any]]] = mapped_column(JSON, default=list)
+    # How the JD requirements were extracted: {method: "llm" | "deterministic", ...}
+    extraction: Mapped[dict[str, Any]] = mapped_column(JSON, default=dict)
 
 
 class EvalRun(Base):

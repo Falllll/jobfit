@@ -1,0 +1,21 @@
+Full-Stack Developer (TypeScript) - Tidewell Clinics (fictional company)
+
+Tidewell runs a booking platform for physiotherapy clinics. Our small product team ships weekly and
+talks to clinic staff every sprint.
+
+Requirements
+- At least 3 years building production web applications
+- TypeScript on both the front end and the back end
+- React and Next.js for the patient booking app
+- Node.js with Express or NestJS for our API
+- Relational databases, we use PostgreSQL with Prisma
+- Writing automated tests (unit tests and end-to-end tests with Playwright or Cypress)
+- Comfortable with Git, code reviews and pull requests
+
+Bonus points
+- Tailwind CSS
+- GraphQL
+- Accessibility (WCAG) experience
+- Experience with healthcare data or GDPR
+
+You will pair often, join on-call once a month, and help shape our design system.

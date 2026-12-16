@@ -1,0 +1,11 @@
+QA Automation Engineer - Lindenvale Clinics (fictional)
+You will own test automation for our patient apps.
+Requirements
+- 2+ years in test automation
+- Playwright or Cypress
+- API testing (Postman or similar)
+- CI pipelines
+- Clear bug reports
+Nice to have
+- Performance testing (k6 or JMeter)
+- Healthcare or regulated industry experience

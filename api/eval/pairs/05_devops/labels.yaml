@@ -1,0 +1,13 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Kubernetes in production", kind: must}
+  - {text: "Terraform infrastructure as code", kind: must}
+  - {text: "AWS or Google Cloud", kind: must}
+  - {text: "CI/CD pipelines (GitLab CI or GitHub Actions)", kind: must}
+  - {text: "Observability with Prometheus, Grafana or Datadog", kind: must}
+  - {text: "Go or Python scripting", kind: nice}
+  - {text: "Security hardening (CIS benchmarks)", kind: nice}
+required_years: 5
+cv_skills: ["Kubernetes", "Terraform", "AWS", "Docker", "Helm", "Prometheus", "Grafana", "Ansible", "Bash", "Linux", "Amazon S3"]

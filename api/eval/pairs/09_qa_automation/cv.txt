@@ -1,0 +1,11 @@
+Ivy Stubbs
+QA Automation Engineer
+Experience
+QA Automation Engineer, Wrenfield Insurance (fictional), 2020 - Present
+- Built UI test suites with Playwright and TypeScript.
+- API tests with Postman and pytest; ran them in GitLab CI.
+- Logged and triaged defects in Jira.
+Manual Tester, Bramble Games (fictional), 2018 - 2020
+- Wrote test plans and exploratory test charters.
+Skills
+Playwright, Selenium, TypeScript, Python, pytest, Postman, Jira, GitLab CI

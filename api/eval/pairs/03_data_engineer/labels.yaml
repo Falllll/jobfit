@@ -1,0 +1,13 @@
+# DRAFT LABELS, NOT REVIEWED BY OWNER. Written by Claude, not hand-labelled.
+status: "draft labels, not reviewed by owner"
+reviewed: false
+requirements:
+  - {text: "Strong SQL", kind: must}
+  - {text: "Python for data processing", kind: must}
+  - {text: "Airflow or Dagster orchestration", kind: must}
+  - {text: "Cloud data warehouse (Snowflake, BigQuery or Redshift)", kind: must}
+  - {text: "dbt", kind: nice}
+  - {text: "Kafka or another streaming tool", kind: nice}
+  - {text: "Terraform", kind: nice}
+required_years: 3
+cv_skills: ["Python", "SQL", "Apache Spark", "Apache Airflow", "dbt", "Snowflake", "pandas", "Git", "Looker", "ETL", "Data Warehousing"]

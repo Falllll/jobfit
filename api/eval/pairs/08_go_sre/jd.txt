@@ -1,0 +1,10 @@
+Site Reliability Engineer - Ravenscar Media (fictional)
+Requirements
+- Go or Rust for production services
+- Kubernetes and Google Cloud
+- Incident response and postmortems
+- Distributed tracing (OpenTelemetry)
+- 3+ years in SRE or backend roles
+Nice to have
+- Terraform
+- Kafka

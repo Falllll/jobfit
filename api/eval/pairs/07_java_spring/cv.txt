@@ -1,0 +1,11 @@
+Gus Dummyfield
+Java Developer
+Experience
+Senior Java Developer, Marlpit Bank (fictional), 01/2018 - Present
+- Designed microservices in Java 17 with Spring Boot and Hibernate.
+- Ran messaging on Kafka and RabbitMQ; Oracle and PostgreSQL databases.
+- Wrote JUnit tests; Jenkins pipelines; code reviews for 6 engineers.
+Java Developer, Stonebridge Telecom (fictional), 2014 - 2017
+- Maintained a Spring MVC billing system on Oracle.
+Skills
+Java, Spring Boot, Hibernate, Kafka, PostgreSQL, Oracle, JUnit, Jenkins, Docker

@@ -1,0 +1,10 @@
+Machine Learning Engineer - Saltmarsh Books (fictional)
+Requirements:
+- Python and PyTorch
+- Experience shipping NLP models (transformers, Hugging Face)
+- Retrieval and ranking: embeddings, vector search
+- Docker and model serving
+Nice to have:
+- MLflow or Weights & Biases
+- Kubernetes
+- Statistics and A/B testing

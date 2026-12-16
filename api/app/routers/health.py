@@ -1,8 +1,6 @@
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Request, Response
-from pydantic import BaseModel, ConfigDict
-from pydantic.alias_generators import to_camel
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
@@ -10,14 +8,9 @@ from sqlalchemy.orm import Session
 from app.config import Settings, get_settings
 from app.db.session import get_session
 from app.llm import LLMClient
+from app.schemas import CamelModel
 
 router = APIRouter(prefix="/api", tags=["health"])
-
-
-class CamelModel(BaseModel):
-    """JSON uses camelCase (like the web app); Python uses snake_case."""
-
-    model_config = ConfigDict(alias_generator=to_camel, populate_by_name=True, serialize_by_alias=True)
 
 
 class OllamaHealth(CamelModel):
